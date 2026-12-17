@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "vector.appearance",
+  "name": "Vector Appearance",
+  "author": "blackfigure0",
+  "license": "GPL-3.0-only",
+  "version": "0.2.0",
+  "sdk": ">=0.1.15 <0.2.0",
+  "abi": 1,
+  "entry": {
+    "windows-x86": "bin/mod.dll"
+  },
+  "resources": "resources",
+  "settings": {
+    "outfit": {
+      "type": "int",
+      "name": "Outfit",
+      "min": 0,
+      "max": 255,
+      "default": 0
+    }
+  }
+}
